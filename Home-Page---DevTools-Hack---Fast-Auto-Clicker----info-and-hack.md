@@ -17,4 +17,12 @@ var autoclicker = setInterval(function(){
     clearInterval(autoclicker);
   }
 }, 1);
+'
 
+
+https://github.com/kristheamazing2/kristheamazing2-dangerous-hacks       -Blooket Hacks
+https://github.com/kristheamazing2/kristheamazing2-dangerous-hacks       -Dangerous Hacks  
+https://github.com/kristheamazing2/cookie-clicker-hacks-kristheamazing2  -Cookie Clicker Hacks
+https://github.com/kristheamazing2/kristheamazing2-boxel-rebound-hacks   -Boxel Rebound Hacks
+https://github.com/kristheamazing2/dinosaurgame-hacks-kristheamazing2    -Dinosaur Game Hacks
+https://github.com/kristheamazing2/Kristheamazing2-Prodigy-Hacks         -Prodigy Hacks
